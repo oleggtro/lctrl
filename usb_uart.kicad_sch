@@ -4,6 +4,15 @@
 	(generator_version "10.0")
 	(uuid "75acfe2f-9cd1-49ce-9b8d-014083775463")
 	(paper "A4")
+	(title_block
+		(title "LCTRL v1")
+		(date "2026-12-12")
+		(rev "v1.0")
+		(company "oleggtro")
+		(comment 1 "See LICENSE file for information on how this project is licensed to you")
+		(comment 3 "the compatible software revision!")
+		(comment 4 "The current hardware revision does not necessarily need to match ")
+	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
@@ -1577,6 +1586,26 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text_box "TODO: find a reasonable usb socket for this layout"
+		(exclude_from_sim no)
+		(at 119.38 53.4178 0)
+		(size 20.32 10.0822)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8c31022f-1d8b-4ce4-9f1a-90e3b0185088")
 	)
 	(junction
 		(at 100.33 111.76)

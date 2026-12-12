@@ -4,6 +4,15 @@
 	(generator_version "10.0")
 	(uuid "4a1b59a8-f6d8-4515-b387-01de13a08d4d")
 	(paper "A4")
+	(title_block
+		(title "LCTRL v1")
+		(date "2026-12-12")
+		(rev "v1.0")
+		(company "oleggtro")
+		(comment 1 "See LICENSE file for information on how this project is licensed to you")
+		(comment 3 "the compatible software revision!")
+		(comment 4 "The current hardware revision does not necessarily need to match ")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
