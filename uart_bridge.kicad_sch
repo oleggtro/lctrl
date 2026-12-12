@@ -1474,7 +1474,7 @@
 	)
 	(text "USB_D-"
 		(exclude_from_sim no)
-		(at 102.362 88.138 0)
+		(at 102.616 85.598 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1485,7 +1485,7 @@
 	)
 	(text "USB_D+"
 		(exclude_from_sim no)
-		(at 102.362 85.344 0)
+		(at 102.616 88.138 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1636,6 +1636,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 88.9) (xy 106.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09ecb91f-4810-43e7-b9f6-8dfe2fcb73df")
+	)
+	(wire
+		(pts
 			(xy 132.08 76.2) (xy 176.53 76.2)
 		)
 		(stroke
@@ -1683,16 +1693,6 @@
 			(type default)
 		)
 		(uuid "1673c2a3-a1aa-4138-a1ce-3fc75fa3b3a5")
-	)
-	(wire
-		(pts
-			(xy 69.85 88.9) (xy 106.68 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2982daa5-81f9-4e89-ac17-c1d02a4d3245")
 	)
 	(wire
 		(pts
@@ -1986,16 +1986,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 86.36) (xy 106.68 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8524a42-4c82-41ed-adbb-ca5e55c822e8")
-	)
-	(wire
-		(pts
 			(xy 168.91 43.18) (xy 168.91 48.26)
 		)
 		(stroke
@@ -2126,6 +2116,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 86.36) (xy 106.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f44bfeef-6725-44c4-a7e7-c7ab36947ed0")
+	)
+	(wire
+		(pts
 			(xy 119.38 132.08) (xy 119.38 138.43)
 		)
 		(stroke
@@ -2136,7 +2136,7 @@
 	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
-		(at 69.85 88.9 180)
+		(at 69.85 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2180,7 +2180,7 @@
 	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
-		(at 69.85 86.36 180)
+		(at 69.85 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2382,84 +2382,6 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/9c2746e9-73eb-4a8f-94bd-22875d188506"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 90.17 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16285639-0775-4a01-9181-bfdbaa84b4d3")
-		(property "Reference" "#PWR024"
-			(at 90.17 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 90.17 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 90.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1bb8c17-d543-4929-b858-12632b4e480a")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/9c2746e9-73eb-4a8f-94bd-22875d188506"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -3341,6 +3263,84 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/9c2746e9-73eb-4a8f-94bd-22875d188506"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 57.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a269c22e-7da4-4c47-a03d-bff714444fd4")
+		(property "Reference" "#PWR014"
+			(at 90.17 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeb0e56f-239b-49de-9652-65adbcf4e728")
+		)
+		(instances
+			(project "lamp-controller"
+				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/9c2746e9-73eb-4a8f-94bd-22875d188506"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
