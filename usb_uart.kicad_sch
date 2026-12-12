@@ -718,161 +718,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_TVS_Filled"
 			(pin_numbers
 				(hide yes)
@@ -1782,12 +1627,6 @@
 		(uuid "80e2a31f-42ec-48d1-ae39-5aba740e28a0")
 	)
 	(junction
-		(at 190.5 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8b667ed8-236a-4801-9967-cb5fa6fc3835")
-	)
-	(junction
 		(at 134.62 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1899,16 +1738,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 69.85) (xy 190.5 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dcc3177-61c5-42f2-ae79-37b34bc4caaa")
-	)
-	(wire
-		(pts
 			(xy 157.48 85.09) (xy 173.99 85.09)
 		)
 		(stroke
@@ -1936,16 +1765,6 @@
 			(type default)
 		)
 		(uuid "4b216c83-c777-4578-84f3-124c81898c62")
-	)
-	(wire
-		(pts
-			(xy 190.5 69.85) (xy 201.93 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d870b35-b5ba-48b8-9540-f0556e28c796")
 	)
 	(wire
 		(pts
@@ -2069,7 +1888,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 69.85) (xy 179.07 69.85)
+			(xy 157.48 69.85) (xy 162.56 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2119,17 +1938,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 80.01) (xy 190.5 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2f88259-a0dc-439b-8451-ef75d4ca1133")
-	)
-	(wire
-		(pts
-			(xy 186.69 69.85) (xy 190.5 69.85)
+			(xy 170.18 69.85) (xy 175.26 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2361,7 +2170,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:Schottky,1N5819WS")
-		(at 182.88 69.85 90)
+		(at 166.37 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2372,7 +2181,7 @@
 		(fields_autoplaced yes)
 		(uuid "58b46125-29d3-4087-9702-7d88234f5700")
 		(property "Reference" "D1"
-			(at 183.1975 63.5 90)
+			(at 166.6875 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2382,7 +2191,7 @@
 			)
 		)
 		(property "Value" "1N5819WS"
-			(at 183.1975 66.04 90)
+			(at 166.6875 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2392,7 +2201,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SOD-323"
-			(at 182.88 71.628 90)
+			(at 166.37 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2403,7 +2212,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409300937_Guangdong-Hottech-1N5819WS_C191023.pdf"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2414,7 +2223,7 @@
 			)
 		)
 		(property "Description" "40V 600mV@1A 1A SOD-323 Schottky Diodes ROHS"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2425,7 +2234,7 @@
 			)
 		)
 		(property "LCSC" "C191023"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2436,7 +2245,7 @@
 			)
 		)
 		(property "Stock" "1836556"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,7 +2256,7 @@
 			)
 		)
 		(property "Price" "0.013USD"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2458,7 +2267,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2469,7 +2278,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +2289,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2491,7 +2300,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2502,7 +2311,7 @@
 			)
 		)
 		(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2513,7 +2322,7 @@
 			)
 		)
 		(property "Manufacturer" "Guangdong Hottech"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2524,7 +2333,7 @@
 			)
 		)
 		(property "Part" "1N5819WS"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2535,7 +2344,7 @@
 			)
 		)
 		(property "Rectified Current" "1A"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2546,7 +2355,7 @@
 			)
 		)
 		(property "Forward Voltage (Vf@If)" "600mV@1A"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +2366,7 @@
 			)
 		)
 		(property "Reverse Voltage (Vr)" "40V"
-			(at 182.88 69.85 0)
+			(at 166.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2661,84 +2470,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 190.5 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84c838e5-8628-41cc-8a36-d06ebccb0763")
-		(property "Reference" "#PWR07"
-			(at 190.5 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 190.5 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13ad4510-6d3a-499c-824b-4e6891366882")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/c4fec05e-0f12-43fc-8507-27256ee30bce"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 100.33 85.09 0)
 		(unit 1)
@@ -2770,7 +2501,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 104.14 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3025,88 +2756,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 190.5 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b35f6bef-1a39-4902-97e8-7044419ebb32")
-		(property "Reference" "C3"
-			(at 194.31 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 194.31 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 191.4652 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 190.5 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9260f10-f31d-412a-ad10-0ed7cbab6a81")
-		)
-		(pin "2"
-			(uuid "78936f70-3d53-436d-84c6-18d53434468d")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/c4fec05e-0f12-43fc-8507-27256ee30bce"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 127 77.47 90)
 		(unit 1)
@@ -3347,7 +2996,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 201.93 69.85 270)
+		(at 175.26 69.85 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3357,7 +3006,7 @@
 		(dnp no)
 		(uuid "fe57c02f-2ced-4716-9165-2297fcd6c871")
 		(property "Reference" "#PWR038"
-			(at 198.12 69.85 0)
+			(at 171.45 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3368,7 +3017,7 @@
 			)
 		)
 		(property "Value" "VIN_BUCK"
-			(at 206.248 69.85 90)
+			(at 179.578 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3379,7 +3028,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 69.85 0)
+			(at 175.26 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,7 +3039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 69.85 0)
+			(at 175.26 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3401,7 +3050,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 201.93 69.85 0)
+			(at 175.26 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

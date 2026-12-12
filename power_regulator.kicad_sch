@@ -5,147 +5,6 @@
 	(uuid "3467786c-e3e7-442a-83ab-fb1f20e19e7c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "ComponentLibrary:SGM2212-3.3XKC3G/TR_Module"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 8.89 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SGM2212-3.3"
-				(at 14.478 -6.096 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 24.892 -14.478 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "kicad-embed://C3294699.pdf"
-				(at 19.05 -17.272 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Power Regulator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SGM2212-3.3XKC3G/TR_Module_0_1"
-				(rectangle
-					(start -6.35 7.62)
-					(end 6.35 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SGM2212-3.3XKC3G/TR_Module_1_1"
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ComponentLibrary:TMI3281"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -13900,7 +13759,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:Schottky,SS52B"
+		(symbol "PCM_JLCPCB-Capacitors:1206,22uF,(2)"
 			(pin_numbers
 				(hide yes)
 			)
@@ -13912,8 +13771,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 2.032 0.834 0)
+			(property "Reference" "C"
+				(at 2.032 1.668 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -13923,8 +13782,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SS52B"
-				(at 2.032 -1.2122 0)
+			(property "Value" "22uF"
+				(at 2.032 -0.3782 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -13934,7 +13793,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_SMB"
+			(property "Footprint" "PCM_JLCPCB:C_1206"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13945,7 +13804,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409200954_hongjiacheng-SS52B_C41410781.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13956,7 +13815,7 @@
 					)
 				)
 			)
-			(property "Description" "20V Independent Type 550mV@5A 5A SMB Schottky Diodes ROHS"
+			(property "Description" "25V 22uF X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13967,7 +13826,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C41410781"
+			(property "LCSC" "C12891"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13978,7 +13837,7 @@
 					)
 				)
 			)
-			(property "Stock" "7882"
+			(property "Stock" "2183567"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13989,7 +13848,7 @@
 					)
 				)
 			)
-			(property "Price" "0.049USD"
+			(property "Price" "0.046USD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14022,7 +13881,7 @@
 					)
 				)
 			)
-			(property "Attrition Qty" "2"
+			(property "Attrition Qty" "4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14033,7 +13892,7 @@
 					)
 				)
 			)
-			(property "Class" "Preferred Component"
+			(property "Class" "Basic Component"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14044,7 +13903,7 @@
 					)
 				)
 			)
-			(property "Category" "Diodes,Schottky Diodes"
+			(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14055,7 +13914,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "hongjiacheng"
+			(property "Manufacturer" "Samsung Electro-Mechanics"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14066,7 +13925,7 @@
 					)
 				)
 			)
-			(property "Part" "SS52B"
+			(property "Part" "CL31A226KAHNNNE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14077,7 +13936,18 @@
 					)
 				)
 			)
-			(property "Rectified Current" "5A"
+			(property "Voltage Rated" "25V"
+				(at 2.032 -2.0462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+					(justify left)
+				)
+			)
+			(property "Tolerance" "±10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14088,7 +13958,7 @@
 					)
 				)
 			)
-			(property "Forward Voltage (Vf@If)" "550mV@5A"
+			(property "Capacitance" "22uF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14099,7 +13969,294 @@
 					)
 				)
 			)
-			(property "Reverse Voltage (Vr)" "20V"
+			(property "Temperature Coefficient" "X5R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1206,22uF,(2)_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1206,22uF,(2)_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_JLCPCB-Diodes:Schottky,SS14"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.032 0.834 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SS14"
+				(at 2.032 -1.2122 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "PCM_JLCPCB:D_SMA"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101109_MDD-Microdiode-Semiconductor-SS14_C2480.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "40V Independent Type 1A 550mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C2480"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Stock" "1115112"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Price" "0.018USD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Process" "SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Minimum Qty" "5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Attrition Qty" "10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Class" "Basic Component"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "MDD（Microdiode Electronics）"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "SS14"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rectified Current" "1A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Forward Voltage (Vf@If)" "550mV@1A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Reverse Voltage (Vr)" "40V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14121,7 +14278,7 @@
 					)
 				)
 			)
-			(property "Reverse Leakage Current (Ir)" "200uA@20V"
+			(property "Reverse Leakage Current (Ir)" "300uA@40V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14143,7 +14300,7 @@
 					)
 				)
 			)
-			(symbol "Schottky,SS52B_0_1"
+			(symbol "Schottky,SS14_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.27) (xy 0 -1.27) (xy 1.27 1.27) (xy -1.27 1.27)
@@ -14169,7 +14326,7 @@
 					)
 				)
 			)
-			(symbol "Schottky,SS52B_1_1"
+			(symbol "Schottky,SS14_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -14741,145 +14898,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -15188,58 +15206,16 @@
 		(uuid "09cb1670-6bad-40f6-8249-15d60aad123c")
 	)
 	(junction
-		(at 74.93 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c1741b9-78d7-47c3-a36a-94a3a562db28")
-	)
-	(junction
 		(at 205.74 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "173e2ee1-9fce-4e60-ba82-ae18b9676a76")
 	)
 	(junction
-		(at 60.96 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "250ecc08-fb6e-4349-9492-b7da41045a2e")
-	)
-	(junction
 		(at 194.31 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "609982f0-be52-4370-9ed6-d0542fbba8d9")
-	)
-	(junction
-		(at 52.07 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a1353cb-e7aa-4bc4-83c6-afa2d4b9e3bf")
-	)
-	(junction
-		(at 60.96 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d4f3b5b-437f-43f6-ad48-ee1135d965ae")
-	)
-	(junction
-		(at 205.74 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9cbbf213-7e1f-4d00-a8ba-2fb053b94b5a")
-	)
-	(junction
-		(at 55.88 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8646f72-ddcc-4d48-998d-3d00f5d3b031")
-	)
-	(junction
-		(at 95.25 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0899a87-54f6-4b2e-8772-e87ddcf90c92")
 	)
 	(junction
 		(at 209.55 76.2)
@@ -15254,16 +15230,16 @@
 		(uuid "c4aafb50-139c-4343-8475-d05c46956fea")
 	)
 	(junction
-		(at 74.93 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c75f77fe-2a7a-43d4-82cf-271fe197d4e0")
-	)
-	(junction
 		(at 205.74 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca145fb8-02b0-4750-aedd-29237ff98219")
+	)
+	(junction
+		(at 205.74 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d66a26eb-7fc0-4b08-aed7-e3215561593e")
 	)
 	(junction
 		(at 215.9 76.2)
@@ -15289,16 +15265,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 107.95) (xy 217.17 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "063df25e-7958-413e-bdee-a661e1d3be49")
-	)
-	(wire
-		(pts
 			(xy 165.1 76.2) (xy 165.1 60.96)
 		)
 		(stroke
@@ -15306,26 +15272,6 @@
 			(type default)
 		)
 		(uuid "06938b9b-b08a-4c4c-a415-27c9656b183c")
-	)
-	(wire
-		(pts
-			(xy 205.74 83.82) (xy 205.74 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14792576-bac1-40da-92bd-2fc416c8503c")
-	)
-	(wire
-		(pts
-			(xy 88.9 50.8) (xy 95.25 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "193c5401-b8fb-44e9-a6d3-b2ec48b446ee")
 	)
 	(wire
 		(pts
@@ -15359,17 +15305,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 72.39) (xy 55.88 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c0861a4-4bdc-48c6-93e8-9864c01de019")
-	)
-	(wire
-		(pts
-			(xy 152.4 133.35) (xy 152.4 147.32)
+			(xy 152.4 124.46) (xy 152.4 147.32)
 		)
 		(stroke
 			(width 0)
@@ -15389,7 +15325,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 113.03) (xy 205.74 107.95)
+			(xy 205.74 83.82) (xy 205.74 107.95)
 		)
 		(stroke
 			(width 0)
@@ -15419,26 +15355,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 107.95) (xy 228.6 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "380ce7b5-6b55-408d-a731-cf274d218090")
-	)
-	(wire
-		(pts
-			(xy 41.91 72.39) (xy 52.07 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f15e431-dbf2-48a8-a0fc-9a45851af98a")
-	)
-	(wire
-		(pts
 			(xy 207.01 76.2) (xy 215.9 76.2)
 		)
 		(stroke
@@ -15446,16 +15362,6 @@
 			(type default)
 		)
 		(uuid "45e866ec-56df-4f3e-9140-d7b688d026ce")
-	)
-	(wire
-		(pts
-			(xy 88.9 55.88) (xy 95.25 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46cc9649-86d6-4429-9b6f-80bd03a86020")
 	)
 	(wire
 		(pts
@@ -15469,17 +15375,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 50.8) (xy 101.6 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "533d6d8d-9957-4276-8219-a24cc3da0853")
-	)
-	(wire
-		(pts
-			(xy 160.02 143.51) (xy 160.02 147.32)
+			(xy 160.02 134.62) (xy 160.02 147.32)
 		)
 		(stroke
 			(width 0)
@@ -15489,17 +15385,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 59.69) (xy 52.07 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5645c557-0fa3-4394-84c9-5c9d162acca3")
-	)
-	(wire
-		(pts
-			(xy 160.02 133.35) (xy 160.02 135.89)
+			(xy 160.02 124.46) (xy 160.02 127)
 		)
 		(stroke
 			(width 0)
@@ -15529,16 +15415,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 69.85) (xy 52.07 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "657bc177-0d4c-4f70-a421-be22852ded48")
-	)
-	(wire
-		(pts
 			(xy 177.8 147.32) (xy 184.15 147.32)
 		)
 		(stroke
@@ -15549,33 +15425,23 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 55.88) (xy 74.93 62.23)
+			(xy 205.74 107.95) (xy 205.74 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "66ca5edc-ce7f-4229-aa14-55255c1ad421")
+		(uuid "678f0146-0c53-48b8-8ad6-3b502593a2e1")
 	)
 	(wire
 		(pts
-			(xy 74.93 55.88) (xy 81.28 55.88)
+			(xy 224.79 107.95) (xy 228.6 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "82f19034-f466-4d48-8cf6-6fb85d2d345c")
-	)
-	(wire
-		(pts
-			(xy 55.88 82.55) (xy 55.88 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bc227c2-c8b6-4ab0-88d1-bdad16c2c8cd")
+		(uuid "83d80aa4-f53b-4d90-b7e0-4a40cd8201cb")
 	)
 	(wire
 		(pts
@@ -15586,46 +15452,6 @@
 			(type default)
 		)
 		(uuid "8eae08ee-0b02-480a-bf0f-7aedb6af67c4")
-	)
-	(wire
-		(pts
-			(xy 74.93 82.55) (xy 74.93 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b754fe-c62f-42a7-a0c4-a8cd7c814999")
-	)
-	(wire
-		(pts
-			(xy 74.93 50.8) (xy 81.28 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a8aa3a6-f4f5-465f-8626-3d4fc83cab91")
-	)
-	(wire
-		(pts
-			(xy 52.07 46.99) (xy 52.07 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a235a609-3cfb-4509-ab17-4c87497497d4")
-	)
-	(wire
-		(pts
-			(xy 60.96 72.39) (xy 66.04 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a507afb6-b7f9-4923-a1f1-3917166ca909")
 	)
 	(wire
 		(pts
@@ -15659,16 +15485,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 85.09) (xy 60.96 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b47ca35b-8bbb-4873-ae99-c9cdece3327b")
-	)
-	(wire
-		(pts
 			(xy 190.5 60.96) (xy 194.31 60.96)
 		)
 		(stroke
@@ -15696,16 +15512,6 @@
 			(type default)
 		)
 		(uuid "c2e0c4f4-0ea1-4e87-94bc-22a9a19c640d")
-	)
-	(wire
-		(pts
-			(xy 52.07 72.39) (xy 55.88 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3e65f23-0782-4494-8727-9bd0fadad60b")
 	)
 	(wire
 		(pts
@@ -15739,26 +15545,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 50.8) (xy 74.93 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da7970dd-cc2e-4615-9726-22369a3086eb")
-	)
-	(wire
-		(pts
-			(xy 74.93 44.45) (xy 74.93 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dae13188-5e18-463d-ae5d-6e01dc133cd4")
-	)
-	(wire
-		(pts
 			(xy 160.02 147.32) (xy 170.18 147.32)
 		)
 		(stroke
@@ -15769,13 +15555,13 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 82.55) (xy 60.96 87.63)
+			(xy 205.74 107.95) (xy 217.17 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dafd9c98-da5c-4859-924f-56db41fbb10a")
+		(uuid "e10fcd72-c770-432a-b21a-41d0ff3a565e")
 	)
 	(wire
 		(pts
@@ -15786,26 +15572,6 @@
 			(type default)
 		)
 		(uuid "e3fb5e25-e30a-46e0-9103-428180de8a9c")
-	)
-	(wire
-		(pts
-			(xy 95.25 55.88) (xy 95.25 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4d4895e-6479-407a-8f57-5153a7ef85bb")
-	)
-	(wire
-		(pts
-			(xy 55.88 72.39) (xy 60.96 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e673b404-a5d4-4a17-9ce3-4d380b4ab298")
 	)
 	(wire
 		(pts
@@ -15826,16 +15592,6 @@
 			(type default)
 		)
 		(uuid "eaf67514-7aa0-467f-b3b2-4f6f8b13f523")
-	)
-	(wire
-		(pts
-			(xy 60.96 72.39) (xy 60.96 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb02d043-05a8-4ec4-a406-80cc8fa97fd1")
 	)
 	(wire
 		(pts
@@ -15876,25 +15632,6 @@
 			(type default)
 		)
 		(uuid "fb078e7b-be7a-4cc0-90ab-5072d893eeb3")
-	)
-	(rule_area
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(dnp yes)
-		(polyline
-			(pts
-				(xy 30.48 33.02) (xy 30.48 99.06) (xy 114.3 99.06) (xy 114.3 33.02)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid "aad1939d-6173-496f-93ac-e0d0d07e73e8")
-		)
 	)
 	(symbol
 		(lib_id "power:VCC")
@@ -16135,7 +15872,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:TVS-Uni,SMAJ13A")
-		(at 160.02 139.7 0)
+		(at 160.02 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16146,7 +15883,7 @@
 		(fields_autoplaced yes)
 		(uuid "24327790-af94-4d16-8350-251653b094f0")
 		(property "Reference" "D7"
-			(at 163.83 138.7474 0)
+			(at 163.83 129.8574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16157,7 +15894,7 @@
 			)
 		)
 		(property "Value" "SMAJ13A"
-			(at 163.83 141.2875 0)
+			(at 163.83 132.3975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16168,7 +15905,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SMA"
-			(at 158.242 139.7 90)
+			(at 158.242 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16179,7 +15916,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312280937_hongjiacheng-SMAJ13A_C19077533.pdf"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16190,7 +15927,7 @@
 			)
 		)
 		(property "Description" "18.6A 400W 21.5V 15.9V Unidirectional 13V SMA ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16201,7 +15938,7 @@
 			)
 		)
 		(property "LCSC" "C19077533"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16212,7 +15949,7 @@
 			)
 		)
 		(property "Stock" "30539"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16223,7 +15960,7 @@
 			)
 		)
 		(property "Price" "0.035USD"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16234,7 +15971,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16245,7 +15982,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16256,7 +15993,7 @@
 			)
 		)
 		(property "Attrition Qty" "2"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16267,7 +16004,7 @@
 			)
 		)
 		(property "Class" "Preferred Component"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16278,7 +16015,7 @@
 			)
 		)
 		(property "Category" "TVS/Fuse/Board Level Protection,Electrostatic And Surge Protection (TVS/ESD)"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16289,7 +16026,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16300,7 +16037,7 @@
 			)
 		)
 		(property "Part" "SMAJ13A"
-			(at 160.02 139.7 0)
+			(at 160.02 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16408,337 +16145,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 52.07 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28b002e7-038f-4382-a6ec-d29c6b2e83ae")
-		(property "Reference" "R11"
-			(at 54.61 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 54.61 67.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 50.292 66.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 52.07 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38f42880-d65a-493a-869e-47be66168513")
-		)
-		(pin "2"
-			(uuid "d54ced41-9d22-4ad7-90c2-0ba393b2f73a")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 52.07 55.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2cdc5c17-c3f7-4c4a-926b-3bb122315478")
-		(property "Reference" "D5"
-			(at 54.61 53.0224 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LED_RED"
-			(at 54.61 55.5624 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 52.07 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 52.07 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 52.07 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "83d06f48-cb40-4ff2-8d08-4960ef30b6f7")
-		)
-		(pin "2"
-			(uuid "1f1f741f-4434-41d0-9799-51738f38c52d")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 60.96 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3807c05c-7c1d-4e49-be84-5b3bc47b6ff2")
-		(property "Reference" "#PWR020"
-			(at 60.96 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 60.96 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69881e97-f5a3-4d13-aa87-64004d404194")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 74.93 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38d94bed-9ace-46df-b27c-11f206d0154e")
-		(property "Reference" "#PWR021"
-			(at 74.93 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 74.93 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 74.93 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49408e4c-a453-4627-affa-dba67abbb5d7")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 184.15 152.4 90)
 		(mirror x)
@@ -16813,85 +16219,6 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 60.96 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3cb97f52-3865-4551-8fcd-54afd339ef16")
-		(property "Reference" "C10"
-			(at 65.532 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 64.516 82.042 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 61.9252 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 60.96 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "37b60f55-4760-4b2b-9ad7-224598351eaf")
-		)
-		(pin "2"
-			(uuid "dba7bc12-f566-48fc-8667-bf1ceb5e3eb1")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -17297,164 +16624,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 220.98 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "58f7d6cb-064b-404a-ab8e-e7c5ae502bab")
-		(property "Reference" "Cin1"
-			(at 220.98 101.092 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22uF"
-			(at 220.98 103.632 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 224.79 106.9848 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "873b51b8-3bb8-41a5-83e6-cd1f61f82aba")
-		)
-		(pin "1"
-			(uuid "2d43d7ec-c193-4253-929f-830c8a135c9e")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "Cin1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 85.09 55.88 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5f93e9df-97bb-4e8b-8c15-60835246a2b9")
-		(property "Reference" "C8"
-			(at 85.09 60.198 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 85.09 62.738 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 88.9 54.9148 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 85.09 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "58fbacd5-5884-4b78-a2d3-9af7a997c039")
-		)
-		(pin "1"
-			(uuid "ba24dfce-c99f-4983-9082-c297633ba69b")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 186.69 60.96 270)
 		(mirror x)
 		(unit 1)
@@ -17485,7 +16654,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 182.88 59.9948 0)
 			(hide yes)
 			(show_name no)
@@ -17693,7 +16862,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 152.4 133.35 0)
+		(at 152.4 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17704,7 +16873,7 @@
 		(fields_autoplaced yes)
 		(uuid "7a978a67-aeaf-45dd-820b-53c0da38fd2e")
 		(property "Reference" "#PWR034"
-			(at 152.4 137.16 0)
+			(at 152.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17715,7 +16884,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 152.4 128.27 0)
+			(at 152.4 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17725,7 +16894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 133.35 0)
+			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17736,7 +16905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 133.35 0)
+			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17747,7 +16916,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 152.4 133.35 0)
+			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17850,7 +17019,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 133.35 180)
+		(at 160.02 124.46 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17861,7 +17030,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a27211c-49e1-406c-b3c8-770ae7e20dba")
 		(property "Reference" "#PWR037"
-			(at 160.02 127 0)
+			(at 160.02 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17872,7 +17041,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 128.27 0)
+			(at 160.02 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17882,7 +17051,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 133.35 0)
+			(at 160.02 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17893,7 +17062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 133.35 0)
+			(at 160.02 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17904,7 +17073,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 133.35 0)
+			(at 160.02 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17921,6 +17090,486 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Capacitors:1206,22uF,(2)")
+		(at 220.98 107.95 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8dd7d95e-0cc4-420c-803e-1f50311b1435")
+		(property "Reference" "Cin1"
+			(at 223.266 102.108 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 222.25 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:C_1206"
+			(at 220.98 109.728 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25V 22uF X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "2183567"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.046USD"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "5"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "4"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "CL31A226KAHNNNE"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "25V"
+			(at 225.298 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "22uF"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "X5R"
+			(at 220.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1d0609f8-8368-415f-8d1e-ea8bce6ec5dd")
+		)
+		(pin "1"
+			(uuid "598c6f1b-ef0d-4a2b-8f2a-5ab69b0005ce")
+		)
+		(instances
+			(project "lamp-controller"
+				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
+					(reference "Cin1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Diodes:Schottky,SS14")
+		(at 173.99 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e78b366-7937-4d26-b49c-749ab3e7d5bb")
+		(property "Reference" "D8"
+			(at 174.3075 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS14"
+			(at 174.3075 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:D_SMA"
+			(at 173.99 149.098 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101109_MDD-Microdiode-Semiconductor-SS14_C2480.pdf"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V Independent Type 1A 550mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "1115112"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.018USD"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "5"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD（Microdiode Electronics）"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "SS14"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rectified Current" "1A"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Voltage (Vf@If)" "550mV@1A"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Voltage (Vr)" "40V"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Diode Configuration" "Independent Type"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Leakage Current (Ir)" "300uA@40V"
+			(at 173.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2907d5a3-03f6-488a-af7c-521325e0600a")
+		)
+		(pin "1"
+			(uuid "df4bdb2d-4dff-4656-8032-7f72ab716cc0")
+		)
+		(instances
+			(project "lamp-controller"
+				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -18019,85 +17668,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 85.09 50.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9558209b-4db0-4051-8717-817d897c0fd0")
-		(property "Reference" "C7"
-			(at 85.09 44.45 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 85.09 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 88.9 49.8348 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 85.09 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29adc74d-34da-4386-aedc-5962b332e192")
-		)
-		(pin "2"
-			(uuid "357782f2-7d75-418c-a288-75a4afc3b43d")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 215.9 48.26 180)
 		(unit 1)
@@ -18170,241 +17740,6 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
 					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 74.93 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aeb49af6-35b0-47df-b25f-e4826cb0ddd7")
-		(property "Reference" "#PWR022"
-			(at 74.93 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 74.93 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3fd33b47-ccd9-4be0-bba0-0c119599d8c2")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 41.91 72.39 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b25167b0-e8c5-46a6-87ff-d4c28068246c")
-		(property "Reference" "#PWR018"
-			(at 45.72 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 38.1 72.3899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 41.91 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eee8f7df-d44d-4e6e-b985-4f2d8651fde1")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 52.07 46.99 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b5f3e4f7-d4a8-4840-89ef-109cb9faf377")
-		(property "Reference" "#PWR019"
-			(at 52.07 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 52.07 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4ccce8f-3b80-481f-a622-d844aa1ff505")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -18484,330 +17819,6 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
 					(reference "Rp1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 101.6 50.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d6730369-68b5-47b0-9d06-e6ba60c1427f")
-		(property "Reference" "#PWR023"
-			(at 107.95 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 50.7999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "575b0e60-9498-4ba1-bf01-d05c34ddc229")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:Schottky,SS52B")
-		(at 173.99 147.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8391d35-c50f-44c8-80f1-659f793a3753")
-		(property "Reference" "D8"
-			(at 174.3075 140.97 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS52B"
-			(at 174.3075 143.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:D_SMB"
-			(at 173.99 149.098 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409200954_hongjiacheng-SS52B_C41410781.pdf"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "20V Independent Type 550mV@5A 5A SMB Schottky Diodes ROHS"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C41410781"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "7882"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.049USD"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "5"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "2"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Preferred Component"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Diodes,Schottky Diodes"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hongjiacheng"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "SS52B"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rectified Current" "5A"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Forward Voltage (Vf@If)" "550mV@5A"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reverse Voltage (Vr)" "20V"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Diode Configuration" "Independent Type"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reverse Leakage Current (Ir)" "200uA@20V"
-			(at 173.99 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b0b9b1b-6ce0-49f0-be69-aa2d46663207")
-		)
-		(pin "2"
-			(uuid "de2072c6-c755-49b6-a6f5-ba056a753ae2")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -19003,7 +18014,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 196.85 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -19046,85 +18057,6 @@
 			(project "lamp-controller"
 				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
 					(reference "Rp3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 55.88 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9c77348-f942-41a6-8e8a-c5fedadb2999")
-		(property "Reference" "C9"
-			(at 51.562 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 52.324 82.042 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 56.8452 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 55.88 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c041bbd2-5e3e-4b3a-aecb-c95c474e0dee")
-		)
-		(pin "1"
-			(uuid "cdd0a4e1-5f51-46bb-b587-9f9cb452756f")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -19232,116 +18164,6 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "ComponentLibrary:SGM2212-3.3XKC3G/TR_Module")
-		(at 74.93 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3d5eb16-eae1-4629-b9cc-4a29a3380602")
-		(property "Reference" "U4"
-			(at 82.55 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SGM2212-3.3"
-			(at 82.55 73.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 50.038 86.868 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "kicad-embed://C3294699.pdf"
-			(at 55.88 89.662 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5da41f9-b9d1-4da8-a3e6-a88f349ad8ff")
-		)
-		(pin "3"
-			(uuid "670263d7-b461-4f2f-b1b2-50eb9f1345e3")
-		)
-		(pin "2"
-			(uuid "75bac5e8-746d-4c86-aa38-ddc4b6740989")
-		)
-		(instances
-			(project "lamp-controller"
-				(path "/e7230538-b09a-4bf0-90d9-0a42979930d9/d1e88236-aadb-4656-8562-edd035cb89d6"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(group "Old Power Regulator (dont print)"
-		(uuid "6f56e740-fe56-4515-b81f-7a280496b83e")
-		(members "0c1741b9-78d7-47c3-a36a-94a3a562db28" "193c5401-b8fb-44e9-a6d3-b2ec48b446ee"
-			"250ecc08-fb6e-4349-9492-b7da41045a2e" "28b002e7-038f-4382-a6ec-d29c6b2e83ae"
-			"2c0861a4-4bdc-48c6-93e8-9864c01de019" "2cdc5c17-c3f7-4c4a-926b-3bb122315478"
-			"3807c05c-7c1d-4e49-be84-5b3bc47b6ff2" "38d94bed-9ace-46df-b27c-11f206d0154e"
-			"3cb97f52-3865-4551-8fcd-54afd339ef16" "3f15e431-dbf2-48a8-a0fc-9a45851af98a"
-			"46cc9649-86d6-4429-9b6f-80bd03a86020" "533d6d8d-9957-4276-8219-a24cc3da0853"
-			"5645c557-0fa3-4394-84c9-5c9d162acca3" "5f93e9df-97bb-4e8b-8c15-60835246a2b9"
-			"657bc177-0d4c-4f70-a421-be22852ded48" "66ca5edc-ce7f-4229-aa14-55255c1ad421"
-			"7a1353cb-e7aa-4bc4-83c6-afa2d4b9e3bf" "7d4f3b5b-437f-43f6-ad48-ee1135d965ae"
-			"82f19034-f466-4d48-8cf6-6fb85d2d345c" "8bc227c2-c8b6-4ab0-88d1-bdad16c2c8cd"
-			"91b754fe-c62f-42a7-a0c4-a8cd7c814999" "9558209b-4db0-4051-8717-817d897c0fd0"
-			"9a8aa3a6-f4f5-465f-8626-3d4fc83cab91" "a235a609-3cfb-4509-ab17-4c87497497d4"
-			"a507afb6-b7f9-4923-a1f1-3917166ca909" "a8646f72-ddcc-4d48-998d-3d00f5d3b031"
-			"aeb49af6-35b0-47df-b25f-e4826cb0ddd7" "b0899a87-54f6-4b2e-8772-e87ddcf90c92"
-			"b25167b0-e8c5-46a6-87ff-d4c28068246c" "b47ca35b-8bbb-4873-ae99-c9cdece3327b"
-			"b5f3e4f7-d4a8-4840-89ef-109cb9faf377" "c3e65f23-0782-4494-8727-9bd0fadad60b"
-			"c75f77fe-2a7a-43d4-82cf-271fe197d4e0" "d6730369-68b5-47b0-9d06-e6ba60c1427f"
-			"da7970dd-cc2e-4615-9726-22369a3086eb" "dae13188-5e18-463d-ae5d-6e01dc133cd4"
-			"dafd9c98-da5c-4859-924f-56db41fbb10a" "e4d4895e-6479-407a-8f57-5153a7ef85bb"
-			"e673b404-a5d4-4a17-9ce3-4d380b4ab298" "e9c77348-f942-41a6-8e8a-c5fedadb2999"
-			"eb02d043-05a8-4ec4-a406-80cc8fa97fd1" "f3d5eb16-eae1-4629-b9cc-4a29a3380602"
 		)
 	)
 )
